@@ -1,4 +1,4 @@
-# A marketer who builds things 👋
+# A GTM engineer who builds things 👋
 
 I'm Daniel, a marketer based in Copenhagen working somewhere between marketing, AI, automation and building things.
 
