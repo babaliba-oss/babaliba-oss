@@ -1,8 +1,8 @@
 # A GTM engineer who builds things 👋
 
-I'm Daniel, a marketer based in Copenhagen working somewhere between marketing, AI, automation and building things.
+I'm Daniel, a GTM Engineer based in Copenhagen working somewhere between marketing, AI, automation and building things.
 
-By day, I work in SaaS marketing at [Claimlane](https://www.claimlane.com/). Outside of that, I spend a lot of time experimenting with AI, automations, APIs and small tools that make work easier.
+I spend a lot of time experimenting with AI, automations, APIs and small tools that make work easier.
 
 Most things I build start with the same question:
 
@@ -32,8 +32,4 @@ There are more experiments on my website, including automations, personal apps a
 🌐 [danielsfita.com](https://danielsfita.com/)
 💼 [LinkedIn](https://www.linkedin.com/in/daniel-%C8%99fi%C8%9Ba-ab7905119/)
 
-I'm not trying to become a software engineer.
-
-I just think marketers should be able to understand technology, experiment with it and build when it makes sense.
-
-So that's what I'm doing here.
+I build with AI and code. I'm not a software engineer, and I don't need to be. Most of what I ship started as a sales or marketing problem.
